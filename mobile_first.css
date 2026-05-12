@@ -1,0 +1,92 @@
+/* Základní reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 15px;
+    font-family: 'Lexend Deca', sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 24px; /* Větší padding nahoře/dole pro mobil */
+}
+
+/* MOBILNÍ DESIGN (výchozí) */
+.container {
+    display: flex;
+    flex-direction: column; /* Karty pod sebou */
+    max-width: 327px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card {
+    padding: 48px;
+}
+
+.card h1 {
+    font-family: 'Big Shoulders Display', cursive;
+    text-transform: uppercase;
+    color: hsl(0, 0%, 95%);
+    font-size: 2.5rem;
+    margin: 35px 0;
+}
+
+.card p {
+    color: hsla(0, 0%, 100%, 0.75);
+    line-height: 1.6;
+    margin-bottom: 25px; /* Menší mezera na mobilu */
+}
+
+/* Barvy */
+.Sedans { background-color: hsl(31, 77%, 52%); }
+.SUVs { background-color: hsl(184, 100%, 22%); }
+.Luxury { background-color: hsl(179, 100%, 13%); }
+
+/* Tlačítka */
+.btn {
+    background-color: hsl(0, 0%, 95%);
+    border: 2px solid hsl(0, 0%, 95%);
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.Sedans .btn { color: hsl(31, 77%, 52%); }
+.SUVs .btn { color: hsl(184, 100%, 22%); }
+.Luxury .btn { color: hsl(179, 100%, 13%); }
+
+.btn:hover {
+    background-color: transparent;
+    color: hsl(0, 0%, 95%) !important;
+}
+
+/* DESKTOP DESIGN (min-width) */
+@media (min-width: 920px) {
+    body {
+        height: 100vh;
+        justify-content: center;
+    }
+
+    .container {
+        flex-direction: row; /* Karty vedle sebe */
+        max-width: 920px;
+    }
+
+    .card p {
+        margin-bottom: 83px; /* Větší mezera na desktopu pro zarovnání tlačítek */
+    }
+}
+
+/* Patička */
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 30px;
+}
